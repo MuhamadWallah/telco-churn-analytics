@@ -1,7 +1,7 @@
 {
-  "run_id": 3,
-  "run_at": "2026-10-23T04:33:52.982887+00:00",
-  "run_type": "manual",
+  "run_id": 4,
+  "run_at": "2026-11-01T11:44:29.568020+00:00",
+  "run_type": "monthly",
   "model_version": "20261023-0259-random-forest",
   "model_name": "Random Forest",
   "trained_at": "2026-10-23T02:59:57+00:00",
